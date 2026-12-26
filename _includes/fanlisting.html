@@ -6,13 +6,10 @@ started working on this since: 23.may.24 -->
 
 <head>
   <meta charset="UTF-8">
-  <link rel="icon" type="image/x-icon" href="/_files/fanlisting/favicon.gif">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>{% unless page.url == "/fanlisting/" %}siinamota fanlisting - {% endunless %}{{ title }}</title>
+  <meta http-equiv="refresh" content="0; url=https://sepiarecord.net/siinamota-fanlisting">
+  <title>Redirecting...</title>
   <link href="/_files/fonts/stylesheet.css" rel="stylesheet">
   <link href="/_files/fanlisting/css/body.css" rel="stylesheet">
-  {% if css %}
-  <link rel="stylesheet" href="/_files/fanlisting/css/{{ css }}.css">{% endif %}
 </head>
 
 <body>
@@ -26,15 +23,10 @@ started working on this since: 23.may.24 -->
     <a {% if page.url=="/fanlisting/about.html" %}class="current" {% endif %}href="about.html">about</a>
   </nav>
 
-  {% unless page.url == "/fanlisting/" %}
-  <header>
-    <h1>{{ title }}</h1>
-    <p>{{ description }}</p>
-  </header>
-  {% endunless %}
-
   <main>
-    {{ content }}
+    <header>
+      <h1>redirecting to current fanlisting...</h1>
+    </header>
   </main>
 
   <script src="https://unpkg.com/@popperjs/core@2"></script>
